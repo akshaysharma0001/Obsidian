@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Webdev/Week 02 - Async JS & Promises/01. Inheritance.md",
+                "file": "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01. Inheritance"
+              "title": "01. HTML"
             }
           }
         ]
@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 297.42578125
+    "width": 297.42578125,
+    "collapsed": true
   },
   "right": {
     "id": "a3920ba2fd51212b",
@@ -220,9 +221,10 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
+    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
+    "Webdev/Week 02 - Async JS & Promises/01. Inheritance.md",
     "Webdev/Week 02 - Async JS & Promises/00. Week 02 - Index.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/02. CSS.md",
     "Webdev/Week 08 - Course Selling App Backend/02. MERN Integration, Multer File Upload & Deployment.md",
     "Webdev/Week 09 - React/27. React Architecture, Virtual DOM & Forms.md",
@@ -245,7 +247,6 @@
     "Webdev/Week 03 - DOM & Bash/00. Week 03 - Index.md",
     "Webdev/Week 09 - React/00. INDEX.md",
     "02. DevOps Syllabus.md",
-    "Webdev/Week 14 - TypeScript/05. Generics and Utility Types.md",
     "Webdev/Week 04 - Express & NPM Basics/package json file.png",
     "Webdev/Week 14 - TypeScript",
     "Webdev/Week 13 - Tailwind/Design - Graphic Design Portfolio Website in Black  White  Dark Classic Minimal Style.pdf",
