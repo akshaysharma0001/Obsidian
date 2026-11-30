@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "b6ba7215512fbcee",
+        "id": "c41ebf0b0a6b6330",
         "type": "tabs",
         "children": [
           {
-            "id": "acb399d90aeebd92",
+            "id": "7b19f6ead121a0ec",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "Webdev/Week 01 - HTML, CSS & JS Basics/02. CSS.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02. CSS"
             }
           }
         ]
@@ -214,8 +218,11 @@
       "obsidian-importer:Import notes": false
     }
   },
-  "active": "acb399d90aeebd92",
+  "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
+    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
+    "Webdev/Week 07 - MongoDB/00. Week 07 - Index.md",
     "01. Web Dev Syllabus.md",
     "Webdev/Week 14 - TypeScript/00. Week 14 - Index.md",
     "Webdev/Week 13 - Tailwind/00. Week 13 - Index.md",
@@ -224,14 +231,11 @@
     "Webdev/Week 10 - Context API & Prop Drilling/00. Week 10 - Index.md",
     "Webdev/Week 09 - React/00. Week 09 - Index.md",
     "Webdev/Week 08 - Course Selling App Backend/00. Week 08 - Index.md",
-    "Webdev/Week 07 - MongoDB/00. Week 07 - Index.md",
     "Webdev/Week 06 - Authentication, Zod & JWT/00. Week 06 - Index.md",
     "Webdev/Week 05 - Express, Git & Middlewares/00. Week 05 - Index.md",
     "Webdev/Week 04 - Express & NPM Basics/00. Week 04 - Index.md",
     "Webdev/Week 03 - DOM & Bash/00. Week 03 - Index.md",
     "Webdev/Week 02 - Async JS & Promises/00. Week 02 - Index.md",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
     "Webdev/Week 09 - React/00. INDEX.md",
     "02. DevOps Syllabus.md",
     "Webdev/Week 14 - TypeScript/05. Generics and Utility Types.md",
