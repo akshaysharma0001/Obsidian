@@ -11,14 +11,12 @@
             "id": "7b19f6ead121a0ec",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
-                "mode": "source",
-                "source": false
+                "file": "DSA/1.Pattern Printing - 2.pdf.pdf"
               },
-              "icon": "lucide-file",
-              "title": "01. HTML"
+              "icon": "lucide-file-text",
+              "title": "1.Pattern Printing - 2.pdf"
             }
           }
         ]
@@ -218,12 +216,14 @@
       "obsidian-importer:Import notes": false
     }
   },
-  "active": "cfc38a0a406da63a",
+  "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
+    "DSA/2.Functions.pdf",
+    "DSA/1.Pattern Printing - 2.pdf.pdf",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
     "Webdev/Week 02 - Async JS & Promises/01. Inheritance.md",
     "Webdev/Week 02 - Async JS & Promises/00. Week 02 - Index.md",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/02. CSS.md",
     "Webdev/Week 08 - Course Selling App Backend/02. MERN Integration, Multer File Upload & Deployment.md",
     "Webdev/Week 09 - React/27. React Architecture, Virtual DOM & Forms.md",
@@ -245,7 +245,6 @@
     "Webdev/Week 04 - Express & NPM Basics/00. Week 04 - Index.md",
     "Webdev/Week 03 - DOM & Bash/00. Week 03 - Index.md",
     "Webdev/Week 09 - React/00. INDEX.md",
-    "02. DevOps Syllabus.md",
     "Webdev/Week 04 - Express & NPM Basics/package json file.png",
     "Webdev/Week 14 - TypeScript",
     "Webdev/Week 13 - Tailwind/Design - Graphic Design Portfolio Website in Black  White  Dark Classic Minimal Style.pdf",
@@ -264,7 +263,6 @@
     "Webdev/Week 12 - UI & UX/images/UI Frontend Development (Pt 2)",
     "Webdev/Week 12 - UI & UX/images/UI Frontend Designing",
     "Webdev/Week 12 - UI & UX/images/Introduction to UI UX",
-    "Webdev/Week 12 - UI & UX/images/Basics Typography",
-    "Webdev/Week 12 - UI & UX/images/Basics Colors"
+    "Webdev/Week 12 - UI & UX/images/Basics Typography"
   ]
 }
