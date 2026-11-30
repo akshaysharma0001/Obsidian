@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 297.42578125,
-    "collapsed": true
+    "width": 297.42578125
   },
   "right": {
     "id": "a3920ba2fd51212b",
@@ -219,7 +218,7 @@
       "obsidian-importer:Import notes": false
     }
   },
-  "active": "7b19f6ead121a0ec",
+  "active": "cfc38a0a406da63a",
   "lastOpenFiles": [
     "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
     "Webdev/Week 02 - Async JS & Promises/01. Inheritance.md",
