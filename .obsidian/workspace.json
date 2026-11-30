@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01. Web Dev Syllabus.md",
+                "file": "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01. Web Dev Syllabus"
+              "title": "00. Week 01 - Index"
             }
           }
         ]
@@ -220,24 +220,35 @@
   },
   "active": "acb399d90aeebd92",
   "lastOpenFiles": [
+    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
+    "01. Web Dev Syllabus.md",
+    "Webdev/Week 13 - Tailwind/00. Week 13 - Index.md",
+    "Webdev/Week 11 - Recoil & Jotai/00. Week 11 - Index.md",
+    "Webdev/Week 10 - Context API & Prop Drilling/00. Week 10 - Index.md",
+    "Webdev/Week 08 - Course Selling App Backend/00. Week 08 - Index.md",
+    "Webdev/Week 07 - MongoDB/00. Week 07 - Index.md",
+    "Webdev/Week 06 - Authentication, Zod & JWT/00. Week 06 - Index.md",
+    "Webdev/Week 05 - Express, Git & Middlewares/00. Week 05 - Index.md",
+    "Webdev/Week 04 - Express & NPM Basics/00. Week 04 - Index.md",
+    "Webdev/Week 03 - DOM & Bash/00. Week 03 - Index.md",
+    "Webdev/Week 02 - Async JS & Promises/00. Week 02 - Index.md",
+    "Webdev/Week 14 - TypeScript/00. Week 14 - Index.md",
+    "Webdev/Week 09 - React/00. Week 09 - Index.md",
     "Webdev/Week 09 - React/00. INDEX.md",
     "02. DevOps Syllabus.md",
-    "01. Web Dev Syllabus.md",
     "Webdev/Week 14 - TypeScript/05. Generics and Utility Types.md",
     "Webdev/Week 14 - TypeScript/04. Interfaces and Types.md",
     "Webdev/Week 05 - Express, Git & Middlewares/09. Git & GitHub Complete Guide.md",
     "Webdev/Week 04 - Express & NPM Basics/package json file.png",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
     "18_lpa_36_week_roadmap_tracker.md",
     "Webdev/01. Web Dev Syllabus.md",
     "Webdev/02. DevOps Syllabus.md",
     "Webdev/Week 14 - TypeScript/03. TypeScript Explicit Types and Inference.md",
     "Webdev/Week 14 - TypeScript/02. JavaScript and TypeScript Primitives.md",
     "Webdev/Week 14 - TypeScript/01. TypeScript Introduction.md",
-    "Webdev/Week 14 - TypeScript/00. Index.md",
     "Webdev/Week 14 - TypeScript",
     "Webdev/Week 13 - Tailwind/Design - Graphic Design Portfolio Website in Black  White  Dark Classic Minimal Style.pdf",
-    "Webdev/Week 13 - Tailwind/01. Tailwind.md",
     "Webdev/Week 13 - Tailwind",
     "Webdev/Week 12 - UI & UX/images/User Interface (UI)/image.png",
     "Webdev/Week 12 - UI & UX/images/User Interface (UI)/image 2.png",
@@ -254,17 +265,6 @@
     "Webdev/Week 12 - UI & UX/images/UI Frontend Designing",
     "Webdev/Week 12 - UI & UX/images/Introduction to UI UX",
     "Webdev/Week 12 - UI & UX/images/Basics Typography",
-    "Webdev/Week 12 - UI & UX/images/Basics Colors",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/10. Resources.md",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/09. Branding (good to know).md",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/08. Web Interactions (Pt 2).md",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/07. UI Frontend Development (Pt 2).md",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/06. UI Frontend Designing.md",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/05. User Experience (UX).md",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/04. User Interface (UI).md",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/03. Introduction to UI UX.md",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/02. Basics Colors.md",
-    "Webdev/Week 12 - UI & UX/UI UX Primitives/01. Basics Typography.md",
-    "Webdev/Week 12 - UI & UX/00. UI UX Primitives.md"
+    "Webdev/Week 12 - UI & UX/images/Basics Colors"
   ]
 }
