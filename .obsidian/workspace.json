@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Webdev/Week 09 - React/00. INDEX.md",
+                "file": "01. Web Dev Syllabus.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00. INDEX"
+              "title": "01. Web Dev Syllabus"
             }
           }
         ]
@@ -218,8 +218,11 @@
       "obsidian-importer:Import notes": false
     }
   },
-  "active": "cfc38a0a406da63a",
+  "active": "acb399d90aeebd92",
   "lastOpenFiles": [
+    "Webdev/Week 09 - React/00. INDEX.md",
+    "02. DevOps Syllabus.md",
+    "01. Web Dev Syllabus.md",
     "Webdev/Week 14 - TypeScript/05. Generics and Utility Types.md",
     "Webdev/Week 14 - TypeScript/04. Interfaces and Types.md",
     "Webdev/Week 05 - Express, Git & Middlewares/09. Git & GitHub Complete Guide.md",
@@ -262,9 +265,6 @@
     "Webdev/Week 12 - UI & UX/UI UX Primitives/03. Introduction to UI UX.md",
     "Webdev/Week 12 - UI & UX/UI UX Primitives/02. Basics Colors.md",
     "Webdev/Week 12 - UI & UX/UI UX Primitives/01. Basics Typography.md",
-    "Webdev/Week 12 - UI & UX/00. UI UX Primitives.md",
-    "Webdev/Week 11 - Recoil & Jotai/03. Jotai.md",
-    "Webdev/Week 11 - Recoil & Jotai/02. Recoil vs Context API.md",
-    "Webdev/Week 11 - Recoil & Jotai/01. Recoil.md"
+    "Webdev/Week 12 - UI & UX/00. UI UX Primitives.md"
   ]
 }
