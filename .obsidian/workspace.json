@@ -11,14 +11,10 @@
             "id": "acb399d90aeebd92",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "00. Week 01 - Index"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ]
@@ -220,12 +216,13 @@
   },
   "active": "acb399d90aeebd92",
   "lastOpenFiles": [
-    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
     "01. Web Dev Syllabus.md",
+    "Webdev/Week 14 - TypeScript/00. Week 14 - Index.md",
     "Webdev/Week 13 - Tailwind/00. Week 13 - Index.md",
+    "Webdev/Week 12 - UI & UX/00. UI UX Primitives.md",
     "Webdev/Week 11 - Recoil & Jotai/00. Week 11 - Index.md",
     "Webdev/Week 10 - Context API & Prop Drilling/00. Week 10 - Index.md",
+    "Webdev/Week 09 - React/00. Week 09 - Index.md",
     "Webdev/Week 08 - Course Selling App Backend/00. Week 08 - Index.md",
     "Webdev/Week 07 - MongoDB/00. Week 07 - Index.md",
     "Webdev/Week 06 - Authentication, Zod & JWT/00. Week 06 - Index.md",
@@ -233,8 +230,8 @@
     "Webdev/Week 04 - Express & NPM Basics/00. Week 04 - Index.md",
     "Webdev/Week 03 - DOM & Bash/00. Week 03 - Index.md",
     "Webdev/Week 02 - Async JS & Promises/00. Week 02 - Index.md",
-    "Webdev/Week 14 - TypeScript/00. Week 14 - Index.md",
-    "Webdev/Week 09 - React/00. Week 09 - Index.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
     "Webdev/Week 09 - React/00. INDEX.md",
     "02. DevOps Syllabus.md",
     "Webdev/Week 14 - TypeScript/05. Generics and Utility Types.md",
@@ -246,7 +243,6 @@
     "Webdev/02. DevOps Syllabus.md",
     "Webdev/Week 14 - TypeScript/03. TypeScript Explicit Types and Inference.md",
     "Webdev/Week 14 - TypeScript/02. JavaScript and TypeScript Primitives.md",
-    "Webdev/Week 14 - TypeScript/01. TypeScript Introduction.md",
     "Webdev/Week 14 - TypeScript",
     "Webdev/Week 13 - Tailwind/Design - Graphic Design Portfolio Website in Black  White  Dark Classic Minimal Style.pdf",
     "Webdev/Week 13 - Tailwind",
