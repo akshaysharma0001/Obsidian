@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "784ac205dcfdf33f",
+        "id": "b6ba7215512fbcee",
         "type": "tabs",
         "children": [
           {
-            "id": "ee46a0a5ce8d3f28",
+            "id": "acb399d90aeebd92",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
+                "file": "Webdev/Week 09 - React/00. INDEX.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01. HTML"
+              "title": "00. INDEX"
             }
           }
         ]
@@ -218,8 +218,13 @@
       "obsidian-importer:Import notes": false
     }
   },
-  "active": "ee46a0a5ce8d3f28",
+  "active": "cfc38a0a406da63a",
   "lastOpenFiles": [
+    "Webdev/Week 14 - TypeScript/05. Generics and Utility Types.md",
+    "Webdev/Week 14 - TypeScript/04. Interfaces and Types.md",
+    "Webdev/Week 05 - Express, Git & Middlewares/09. Git & GitHub Complete Guide.md",
+    "Webdev/Week 04 - Express & NPM Basics/package json file.png",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
     "18_lpa_36_week_roadmap_tracker.md",
     "Webdev/01. Web Dev Syllabus.md",
     "Webdev/02. DevOps Syllabus.md",
@@ -240,7 +245,6 @@
     "Webdev/Week 12 - UI & UX/images/User Experience (UX)/image 3.png",
     "Webdev/Week 12 - UI & UX/images/User Experience (UX)/image 2.png",
     "Webdev/Week 12 - UI & UX/images/User Experience (UX)/image 1.png",
-    "Webdev/Week 12 - UI & UX/images/UI Frontend Development (Pt 2)/image.png",
     "Webdev/Week 12 - UI & UX/images/User Interface (UI)",
     "Webdev/Week 12 - UI & UX/images/User Experience (UX)",
     "Webdev/Week 12 - UI & UX/images/UI Frontend Development (Pt 2)",
@@ -261,10 +265,6 @@
     "Webdev/Week 12 - UI & UX/00. UI UX Primitives.md",
     "Webdev/Week 11 - Recoil & Jotai/03. Jotai.md",
     "Webdev/Week 11 - Recoil & Jotai/02. Recoil vs Context API.md",
-    "Webdev/Week 11 - Recoil & Jotai/01. Recoil.md",
-    "Webdev/Week 10 - Context API & Prop Drilling/01. Context API & Prop Drilling Code.md",
-    "Webdev/Week 09 - React/25. Notes.md",
-    "Webdev/Week 09 - React/24. Introducing recoil.md",
-    "Webdev/Week 09 - React/23. Testing the context api.md"
+    "Webdev/Week 11 - Recoil & Jotai/01. Recoil.md"
   ]
 }
