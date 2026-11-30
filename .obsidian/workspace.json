@@ -11,12 +11,14 @@
             "id": "7b19f6ead121a0ec",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "DSA/1.Pattern Printing - 2.pdf.pdf"
+                "file": "DSA/C++ Prerequisites for DSA.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "1.Pattern Printing - 2.pdf"
+              "icon": "lucide-file",
+              "title": "C++ Prerequisites for DSA"
             }
           }
         ]
@@ -81,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 297.42578125
+    "width": 297.42578125,
+    "collapsed": true
   },
   "right": {
     "id": "a3920ba2fd51212b",
@@ -218,8 +221,9 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
-    "DSA/2.Functions.pdf",
+    "DSAVL.md",
     "DSA/1.Pattern Printing - 2.pdf.pdf",
+    "DSA/2.Functions.pdf",
     "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
     "Webdev/Week 02 - Async JS & Promises/01. Inheritance.md",
@@ -262,7 +266,6 @@
     "Webdev/Week 12 - UI & UX/images/User Experience (UX)",
     "Webdev/Week 12 - UI & UX/images/UI Frontend Development (Pt 2)",
     "Webdev/Week 12 - UI & UX/images/UI Frontend Designing",
-    "Webdev/Week 12 - UI & UX/images/Introduction to UI UX",
-    "Webdev/Week 12 - UI & UX/images/Basics Typography"
+    "Webdev/Week 12 - UI & UX/images/Introduction to UI UX"
   ]
 }
