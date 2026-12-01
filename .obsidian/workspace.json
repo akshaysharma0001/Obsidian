@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSAVL.md",
+                "file": "Project/snippet-vault.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DSAVL"
+              "title": "snippet-vault"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 297.42578125,
-    "collapsed": true
+    "width": 297.42578125
   },
   "right": {
     "id": "a3920ba2fd51212b",
@@ -221,9 +220,9 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
+    "DSAVL.md",
     "Project/snippet-vault.md",
     "DSA/C++ Prerequisites for DSA.md",
-    "DSAVL.md",
     "DSA/1.Pattern Printing - 2.pdf.pdf",
     "DSA/2.Functions.pdf",
     "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
