@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSA/DSA Resources.md",
+                "file": "Webdev/Week 01 - HTML, CSS & JS Basics/05. Full Stack & MERN Architecture.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DSA Resources"
+              "title": "05. Full Stack & MERN Architecture"
             }
           }
         ]
@@ -220,16 +220,20 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
+    "Webdev/Week 01 - HTML, CSS & JS Basics/flexbox.png",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/04. Classes in JS.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/03. Javascript.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/02. CSS.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
+    "DSA/DSA Resources.md",
     "Project/snippet-vault.md",
     "DSAVL.md",
     "DSA/C++ Prerequisites for DSA.md",
     "DSA/1.Pattern Printing - 2.pdf.pdf",
     "DSA/2.Functions.pdf",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
     "Webdev/Week 02 - Async JS & Promises/01. Inheritance.md",
     "Webdev/Week 02 - Async JS & Promises/00. Week 02 - Index.md",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/02. CSS.md",
     "Webdev/Week 08 - Course Selling App Backend/02. MERN Integration, Multer File Upload & Deployment.md",
     "Webdev/Week 09 - React/27. React Architecture, Virtual DOM & Forms.md",
     "Webdev/Week 07 - MongoDB/08. Aggregation Pipeline.md",
@@ -244,10 +248,6 @@
     "Webdev/Week 11 - Recoil & Jotai/00. Week 11 - Index.md",
     "Webdev/Week 10 - Context API & Prop Drilling/00. Week 10 - Index.md",
     "Webdev/Week 09 - React/00. Week 09 - Index.md",
-    "Webdev/Week 08 - Course Selling App Backend/00. Week 08 - Index.md",
-    "Webdev/Week 06 - Authentication, Zod & JWT/00. Week 06 - Index.md",
-    "Webdev/Week 05 - Express, Git & Middlewares/00. Week 05 - Index.md",
-    "Webdev/Week 04 - Express & NPM Basics/00. Week 04 - Index.md",
     "Webdev/Week 04 - Express & NPM Basics/package json file.png",
     "Webdev/Week 14 - TypeScript",
     "Webdev/Week 13 - Tailwind/Design - Graphic Design Portfolio Website in Black  White  Dark Classic Minimal Style.pdf",
