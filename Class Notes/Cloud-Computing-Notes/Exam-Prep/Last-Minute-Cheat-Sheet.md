@@ -7,6 +7,15 @@ assignment_refs: ["Assg 1", "Assg 2"]
 status: pending
 tags: [cloud-computing, mca-sem3, exam-prep, cheat-sheet]
 ---
+---
+subject: Cloud Computing
+module: Exam-Prep
+weightage: "45 Marks"
+priority: High
+assignment_refs: ["Assg 1", "Assg 2"]
+status: pending
+tags: [cloud-computing, mca-sem3, exam-prep, cheat-sheet]
+---
 
 # Last-Minute Rapid Revision Cheat Sheet
 
@@ -39,7 +48,7 @@ tags: [cloud-computing, mca-sem3, exam-prep, cheat-sheet]
 
 ## 3. SLA Downtime Formulas & Nines Table
 
-- **Annual Hours:** $365 \times 24 = \mathbf{8,760\text{ hrs/yr}}$ ($525,600\text{ mins/yr}$)
+- **Annual Hours:** $365 \times 24 = \mathbf{8,760\text{ hrs/yr}}$ ($525,600\text{ mins/yr} = 31,536,000\text{ secs/yr}$)
 - **Formula:** $\text{Allowable Downtime} = (1 - \text{Availability}) \times 8,760\text{ hrs}$
 
 | Availability ("Nines") | Downtime % | Annual Hours | Exact Annual Downtime (H : M : S) |
@@ -49,7 +58,7 @@ tags: [cloud-computing, mca-sem3, exam-prep, cheat-sheet]
 | **99.99%** ("Four Nines") | $0.01\%$ ($0.0001$) | $0.876\text{ hrs}$ | **52m 33.6s** |
 | **99.999%** ("Five Nines") | $0.001\%$ ($0.00001$) | $0.0876\text{ hrs}$ | **5m 15.36s** |
 
-> *Quick Tip:* $0.1 \times 8760 = 8.76\text{ h}$; $0.76 \times 60 = 45.6\text{ m}$; $0.6 \times 60 = 36\text{ s}$. Every extra "nine" divides downtime by $10$.
+> *Quick Tip:* $0.1\% = 0.001$, so $0.001 \times 8760 = 8.76\text{ h}$; $0.76 \times 60 = 45.6\text{ m}$; $0.6 \times 60 = 36\text{ s}$. Every extra "nine" divides downtime by $10$.
 
 ---
 
@@ -125,34 +134,38 @@ tags: [cloud-computing, mca-sem3, exam-prep, cheat-sheet]
 
 ## 6. Compact Architecture Diagrams
 
-### Security Reference Model (SRM) Layers
+### Security Reference Model (SRM — Lecture 8, Slide 8)
 ```mermaid
 flowchart TB
-    L1["1. IAM (Identity, MFA, RBAC, Least Privilege)"] --> L2["2. Network Security (VPC, WAF, TLS, DDoS Shield)"]
-    L2 --> L3["3. Infrastructure Security (Hypervisor Hardening, Isolation, Patching)"]
-    L3 --> L4["4. Data Security (AES-256 At Rest/Transit, KMS/CMEK, DLP)"]
-    L4 --> L5["5. Monitoring & Incident Response (SIEM, Audit Logs, IR Playbooks)"]
+    U["Users and Devices<br/>(Students · Faculty · Administrators)"] --> IAM["Identity and Access Security<br/>(Authentication · Authorization · MFA · IAM)"]
+    subgraph Core["Core Cloud Security Domains"]
+        direction LR
+        Net["Network Security<br/>(Firewalls, TLS, Segmentation)"]
+        App["Application Security<br/>(Secure Coding, API Protection)"]
+        Inf["Infrastructure Security<br/>(VMs, Hypervisors, Servers)"]
+        Dat["Data Security<br/>(Encryption, Backups, Access Control)"]
+    end
+    IAM --> Core --> Mon["Monitoring, Governance and Compliance<br/>(Logging · Threat Detection · Auditing · Incident Response)"]
 ```
 
 ### Type 1 vs. Type 2 Hypervisor
 ```mermaid
 flowchart LR
     subgraph T1["Type 1 (Bare-Metal)"]
+        direction TB
         V1["Guest VMs"] --> H1["Hypervisor (ESXi/KVM)"] --> HW1["Physical Hardware"]
     end
     subgraph T2["Type 2 (Hosted)"]
+        direction TB
         V2["Guest VMs"] --> H2["Hypervisor (VirtualBox)"] --> OS2["Host OS"] --> HW2["Physical Hardware"]
     end
 ```
 
-### Multi-Cloud Ecosystem
+### Multi-Cloud Ecosystem (DoubleHorn / Lecture 9)
 ```mermaid
 flowchart TB
-    Org["Enterprise IT"] --> CMP["Cloud Management Platform (CMP) / Broker"]
-    CMP --> AWS["AWS (Compute / AI)"]
-    CMP --> Azure["Azure (Enterprise / AD)"]
-    CMP --> GCP["GCP (BigQuery / ML)"]
-    CMP --> Priv["Private Cloud (OpenStack / VMware)"]
+    CSPs["CSPs (Vendor 1 · Vendor 2 · Vendor 3)"] --> CMP["Multi-Cloud Management Platform<br/>(Dashboard · Services · Reporting · Design · Marketplace · Billing)"]
+    Users["End Users (Employees · Partners · Customers)"] --> CMP
 ```
 
 ---

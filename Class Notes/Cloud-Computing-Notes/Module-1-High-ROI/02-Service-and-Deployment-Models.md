@@ -7,6 +7,15 @@ assignment_refs: [Q3, Q4, Q5]
 status: pending
 tags: [cloud-computing, mca-sem3, module-1]
 ---
+---
+subject: Cloud Computing
+module: Module 1
+weightage: "12-15 Marks"
+priority: Medium
+assignment_refs: [Q3, Q4, Q5]
+status: pending
+tags: [cloud-computing, mca-sem3, module-1]
+---
 
 # 02 — Cloud Service Models & Deployment Models
 
@@ -33,16 +42,20 @@ Cloud computing delivers IT capabilities across three primary service layers, pl
 ```mermaid
 flowchart LR
     subgraph OnPrem["On-Premises (You Manage All)"]
+        direction TB
         O1["Data & Access"] --> O2["Applications"] --> O3["Runtime & Middleware"] --> O4["Operating System"] --> O5["Virtualization & Hardware"]
     end
     subgraph IaaS["IaaS (e.g., AWS EC2)"]
-        I1["Consumer: Data, Apps, Runtime, Middleware, OS"] --> I2["Vendor: Virtualization, Servers, Storage, Network"]
+        direction TB
+        I1["Consumer:<br/>Data, Apps, Runtime,<br/>Middleware, OS"] --> I2["Vendor:<br/>Virtualization, Servers,<br/>Storage, Network"]
     end
     subgraph PaaS["PaaS (e.g., Google App Engine)"]
-        P1["Consumer: Data & Applications"] --> P2["Vendor: Runtime, Middleware, OS, Virtualization, Hardware"]
+        direction TB
+        P1["Consumer:<br/>Data & Applications"] --> P2["Vendor:<br/>Runtime, Middleware, OS,<br/>Virtualization, Hardware"]
     end
     subgraph SaaS["SaaS (e.g., Salesforce)"]
-        S1["Consumer: User Access & Data Config"] --> S2["Vendor: Applications, Runtime, OS, Virtualization, Hardware"]
+        direction TB
+        S1["Consumer:<br/>User Access & Data Config"] --> S2["Vendor:<br/>Applications, Runtime, OS,<br/>Virtualization, Hardware"]
     end
 ```
 
@@ -114,13 +127,20 @@ flowchart LR
 
 ---
 
-## 4. Syllabus Case Studies: Private vs. Public Cloud Platforms
+## 4. Private Cloud Vendor Categories & Platform Case Studies (Lectures 5 & 6)
 
-### Private Cloud Case Study: **OpenStack**
+### 4.1 Private Cloud Vendor Categories *(Lecture 5)*
+1. **Services-Led Technology Vendors:** Large vendors with extensive customer bases, partner ecosystems, and sophisticated in-house hardware/software stacks whose consulting teams help companies lacking internal cloud expertise address security, governance, and cost.
+2. **Systems Integrators:** Specialists with deep knowledge of data center creation, security, and service orientation who partner with technology providers to design, integrate, and implement private/hybrid clouds end-to-end.
+3. **Technology Enablers:** Vendors offering SOA, service management, security, testing, storage, virtualization, and network management tools revamped for cloud environments *(sometimes cynically called **"cloud washing"**)*.
+
+- **Major Private Cloud Platforms (Lecture 5):** Microsoft Private Cloud, VMware vCloud Suite Private Cloud, **OpenStack Private Cloud**, Platform9 OpenStack Private Cloud, Apache CloudStack Private Cloud.
+
+### 4.2 Private Cloud Case Study: **OpenStack**
 - An open-source cloud operating system that controls large pools of compute, storage, and networking resources throughout a data center.
 - **Core Components:** **Nova** (Compute/VM lifecycle), **Swift** (Object Storage), **Cinder** (Block Storage), **Neutron** (Software-Defined Networking), **Keystone** (Identity/Auth), **Horizon** (Web Dashboard), **Glance** (VM Image Service).
 
-### Public Cloud Case Study: **Amazon Web Services (AWS)**
+### 4.3 Public Cloud Case Study: **Amazon Web Services (AWS)**
 - Market-leading public cloud offering over 200 services on a pay-as-you-go OpEx model across global Regions and Availability Zones (AZs).
 - **Core Building Blocks:**
   - **EC2 (Elastic Compute Cloud):** Resizable virtual servers (IaaS).
@@ -137,7 +157,7 @@ flowchart LR
 - [ ] Contrast Public, Private, Hybrid, and Community Clouds across governance, multi-tenancy, security, cost, and latency.
 - [ ] Draw and justify the **HIPAA Healthcare Hybrid Cloud** architecture for 5x flu-season traffic spikes.
 - [ ] Define **VPC** and **Cloud Bursting** with a concrete use case.
-- [ ] Name 4 core OpenStack services and 4 core AWS services with their roles.
+- [ ] List the **3 Private Cloud Vendor Categories** (Services-led, Systems integrators, Technology enablers / "cloud washing") and name 4 core OpenStack & 4 core AWS services.
 
 ---
 **Related Notes:** [[01-Evolution-Traditional-vs-Cloud]] | [[03-Adoption-Challenges-and-SLA-Math]] | [[05-VM-Migration-PrivateCloud-LoadBalancer]]

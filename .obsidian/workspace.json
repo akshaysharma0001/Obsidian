@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/01-Evolution-Traditional-vs-Cloud.md",
+                "file": "Class Notes/Cloud-Computing-Notes/Exam-Prep/Assignment-1-Complete-Answers.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01-Evolution-Traditional-vs-Cloud"
+              "title": "Assignment-1-Complete-Answers"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 297.42578125,
-    "collapsed": true
+    "width": 384.9375
   },
   "right": {
     "id": "a3920ba2fd51212b",
@@ -221,24 +220,24 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
-    "Class Notes/Cloud-Computing-Notes/00-MOC-Cloud-Computing.md",
+    "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/04-Virtualization-and-Hypervisors.md",
+    "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/02-Service-and-Deployment-Models.md",
+    "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/05-Multi-Cloud-Management.md",
+    "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security/04-Cloud-Attacks-and-Vendors.md",
+    "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security/02-Security-Reference-Model-and-Boundaries.md",
+    "Class Notes/Cloud-Computing-Notes/Exam-Prep/Last-Minute-Cheat-Sheet.md",
     "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/01-Evolution-Traditional-vs-Cloud.md",
+    "Class Notes/Cloud-Computing-Notes/00-MOC-Cloud-Computing.md",
     "Class Notes/Cloud-Computing-Notes/Exam-Prep/Assignment-1-Complete-Answers.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security/01-Traditional-vs-Cloud-Security.md",
     "Class Notes/Full stack/01. Introduction to Full Stack Development.md",
-    "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security/04-Cloud-Attacks-and-Vendors.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security/03-Cloud-Threats-and-Abuse.md",
-    "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security/02-Security-Reference-Model-and-Boundaries.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/09-Future-Trends-in-Cloud.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/08-Cloud-SCM-and-CRM.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/07-Cloud-Enablers-BI-and-BigData.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/06-Biz-Clouds-Industry-Domains.md",
-    "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/05-Multi-Cloud-Management.md",
     "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/05-VM-Migration-PrivateCloud-LoadBalancer.md",
-    "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/04-Virtualization-and-Hypervisors.md",
     "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/03-Adoption-Challenges-and-SLA-Math.md",
-    "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/02-Service-and-Deployment-Models.md",
-    "Class Notes/Cloud-Computing-Notes/Exam-Prep/Last-Minute-Cheat-Sheet.md",
     "Class Notes/Cloud-Computing-Notes/Exam-Prep/Assignment-2-Complete-Answers.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers",

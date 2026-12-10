@@ -7,6 +7,15 @@ assignment_refs: [Q9, Q10, Q13]
 status: pending
 tags: [cloud-computing, mca-sem3, module-1]
 ---
+---
+subject: Cloud Computing
+module: Module 1
+weightage: "12-15 Marks"
+priority: Medium
+assignment_refs: [Q9, Q10, Q13]
+status: pending
+tags: [cloud-computing, mca-sem3, module-1]
+---
 
 # 04 — Virtualization, Hypervisors & x86 Ring Architecture
 
@@ -14,9 +23,20 @@ tags: [cloud-computing, mca-sem3, module-1]
 
 ---
 
-## 1. Virtualization & Hypervisor Fundamentals
+## 1. Virtualization Fundamentals & Reference Model (Lecture 3)
 
 **Virtualization** is the abstraction of physical computing resources (CPU, memory, storage, network) into isolated, software-defined virtual environments. A **Hypervisor** (or **Virtual Machine Manager — VMM**) is the software/firmware layer that creates, schedules, and isolates Virtual Machines (VMs) on top of physical hardware.
+
+### Virtualization Reference Model (3 Major Components)
+1. **Guest:** System components (virtual images, applications, users) that interact with the virtualization layer rather than directly with the host.
+2. **Virtualization Layer:** Software/hardware emulation layer responsible for recreating the same or a different execution environment for the guest.
+3. **Host:** Original underlying environment (physical hardware, storage, networking, and sometimes host OS) where the virtualization layer runs.
+
+### Four Core Characteristics of Virtualized Environments *(Lecture 3, Slide 10)*
+- **Sharing:** Partitioning **one** physical resource into **multiple** isolated virtual resources.
+- **Aggregation:** Combining **multiple** physical resources into **one** larger logical virtual resource (e.g., storage pooling).
+- **Emulation:** Presenting a virtual environment that mimics a **different** hardware/software architecture than the underlying physical host.
+- **Isolation:** Strictly separating virtual workloads so failures or untrusted apps in one VM cannot affect others.
 
 ### Machine Reference Interfaces: ISA vs. ABI
 - **ISA (Instruction Set Architecture):** The boundary between hardware and privileged system software (registers, CPU instructions, memory, interrupts). **System VMs** expose a virtualized **ISA**.
@@ -29,7 +49,7 @@ tags: [cloud-computing, mca-sem3, module-1]
 ### Architectural Stacks (ISA & ABI Interfaces)
 
 ```mermaid
-flowchart TB
+flowchart LR
     subgraph T1["Type 1: Bare-Metal / Native Hypervisor"]
         direction TB
         T1VM["VM 1 (Guest OS + Apps)  |  VM 2 (Guest OS + Apps)"]
@@ -127,13 +147,22 @@ Intel VT-x (and AMD-V) introduces **VMX (Virtual Machine Extensions)**, splittin
 
 ---
 
-## 5. Server, Storage, and Network Virtualization (Assg 1 Q13)
+## 5. Server, Storage, Network & Other Virtualization Types (Assg 1 Q13 & Lecture 3)
+
+### 5.1 Core Infrastructure Virtualization (Assg 1 Q13)
 
 | Type | What It Decouples | How It Works | Concrete Example |
 | :--- | :--- | :--- | :--- |
 | **Server Virtualization** | Decouples **OS & applications** from physical **CPU, RAM, and motherboard**. | Hypervisor abstracts physical cores and DIMMs into logical **vCPUs** and **vRAM**, running multiple isolated VMs on one physical host. | Running 10 Linux & Windows VMs on a single Dell PowerEdge server via **VMware ESXi**. |
 | **Storage Virtualization** | Decouples **logical storage volumes** from **physical disks/arrays**. | Software-Defined Storage (SDS) pools scattered HDDs, SSDs, and SANs into a single unified logical namespace/pool with thin provisioning. | **SANs**, **VMware vSAN**, **Ceph**, or AWS **EBS** presenting a single logical disk across distributed drives. |
-| **Network Virtualization** | Decouples **network topology & policies** from **physical switches, cables, and NICs**. | **Software-Defined Networking (SDN)** creates virtual switches, routers, VLANs, and **overlay tunnels (VXLAN)** in software over shared physical links. | **VMware NSX**, **OpenStack Neutron**, or **AWS VPC** isolating tenant subnets on shared data center switches. |
+| **Network Virtualization** | Decouples **network topology & policies** from **physical switches, cables, and NICs**. | **Software-Defined Networking (SDN)** creates virtual switches, routers, **VLANs** (external), **NAT** (internal), and **overlay tunnels (VXLAN)** in software over shared physical links. | **VMware NSX**, **OpenStack Neutron**, or **AWS VPC** isolating tenant subnets on shared data center switches. |
+
+### 5.2 Other Virtualization Levels & Types *(Lecture 3 Short Notes)*
+- **OS-Level Virtualization (Containers):** No hypervisor; a single OS kernel provides multiple isolated user-space instances sharing the same host kernel *(e.g., Solaris Containers, BSD Jails, Linux VServer, Docker)*.
+- **Programming Language-Level Virtualization:** A virtual machine executes compiled **bytecode** for portability across platforms *(e.g., Java Virtual Machine — JVM, .NET CLR)*.
+- **Application-Level Virtualization:** Allows apps to run without native installation by encapsulating private copies of registry files, libraries, and partial file systems to avoid conflicts.
+- **Desktop Virtualization:** Abstracts a personal computer's desktop environment via a client/server model so the same desktop is accessible from anywhere *(VDI / DaaS)*.
+- **Application Server Virtualization:** Abstracts a cluster of application servers into a single logical application server using **load balancing** for high availability and better QoS.
 
 > [!example] Real-World Example
 > In a modern data center, a single physical host runs **Server Virtualization** (KVM) for 20 tenant VMs, **Network Virtualization** (Open vSwitch / VXLAN) to give each tenant an isolated virtual LAN, and **Storage Virtualization** (Ceph) to let any VM mount its virtual disk regardless of which physical rack holds the drives.
@@ -142,11 +171,11 @@ Intel VT-x (and AMD-V) introduces **VMX (Virtual Machine Extensions)**, splittin
 
 ## Self-Test Revision Checklist
 
+- [ ] Name the **3 Virtualization Reference Model components** (Guest, Virtualization Layer, Host) and **4 Characteristics** (Sharing, Aggregation, Emulation, Isolation).
 - [ ] Draw Type 1 vs. Type 2 Hypervisor stacks with **ISA** and **ABI** labels and compare them across 5 metrics.
 - [ ] Explain the **3 Popek–Goldberg criteria** and the **3 modules** of the Hypervisor Reference Architecture.
-- [ ] Explain **Ring 0 Privilege Compression** and contrast Full, Para-, and Hardware-Assisted Virtualization.
-- [ ] Explain how **Intel VT-x / AMD-V** (VMX Root vs. Non-Root) eliminates binary translation.
-- [ ] Summarize how Server, Storage, and Network Virtualization decouple logical resources from physical hardware.
+- [ ] Explain **Ring 0 Privilege Compression** and contrast Full, Para-, and Hardware-Assisted Virtualization (**Intel VT-x / AMD-V**).
+- [ ] Summarize Server, Storage, Network, OS-level, Language-level (JVM), Application-level, Desktop, and Application Server virtualization.
 
 ---
 **Related Notes:** [[03-Adoption-Challenges-and-SLA-Math]] | [[05-VM-Migration-PrivateCloud-LoadBalancer]]

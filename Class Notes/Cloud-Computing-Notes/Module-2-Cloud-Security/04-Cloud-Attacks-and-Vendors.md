@@ -7,6 +7,15 @@ assignment_refs: [Assg-2-Q6]
 status: pending
 tags: [cloud-computing, mca-sem3, module-2, security]
 ---
+---
+subject: Cloud Computing
+module: Module 2
+weightage: "30-33 Marks"
+priority: High
+assignment_refs: [Assg-2-Q6]
+status: pending
+tags: [cloud-computing, mca-sem3, module-2, security]
+---
 
 # 04 — Cloud Attacks & Security Vendors (Public & Private)
 
@@ -17,14 +26,27 @@ tags: [cloud-computing, mca-sem3, module-2, security]
 
 ## 1. Internal vs. External Attackers in Cloud Computing
 
-Cloud environments face threats from two distinct categories of adversaries:
+Cloud environments face threats from two distinct categories of adversaries (Lecture 8, Slides 17–18):
 
 | Dimension | External Attackers | Internal Attackers (Insiders) |
 | :--- | :--- | :--- |
-| **Origin** | Outside the organization/CSP network (internet). | Inside the organization or CSP (employees, admins, contractors). |
-| **Access Level** | Starts with **zero legitimate access**; must exploit vulnerabilities, phishing, or stolen credentials. | Already possesses **legitimate, often privileged access** behind perimeter firewalls. |
-| **Common Techniques** | API exploitation, DDoS/EDoS, credential stuffing, phishing, VM Escape from rented IaaS instances. | Privilege abuse, unauthorized data exfiltration, sabotaging configurations, selling tenant data. |
+| **Origin** | **Not employed** by the CSP, customer, or third-party supporting organization (internet). | **Employed** by the CSP, customer, or supporting third-party provider. |
+| **Access Level** | Has **no authorized access** to cloud services, customer data, or infrastructure. | May have **existing authorized access** depending on their organizational role. |
+| **Common Techniques** | Exploits technical, operational, process, and **social engineering** vulnerabilities (API exploits, DDoS/EDoS, phishing, VM Escape). | Uses **existing privileges** to gain further access or assist third parties against CIA of cloud information. |
 | **Detection Difficulty** | Moderate (often triggers WAF, IDS/IPS, or failed-login alerts). | High (activity blends in with normal administrative workflows). |
+
+### 1.1 Internal vs. External Security Requirements *(Lecture 8, Slide 19)*
+
+To defend against both internal and external attackers, cloud systems enforce distinct security requirements across the boundary:
+
+| Internal Security Requirements | External Security Requirements |
+| :--- | :--- |
+| **Maintain identity of active users** across internal systems. | External connections must incorporate **adequate security controls**. |
+| **Hide internal Domain Name Systems (DNS)** from external exposure. | All external connections must incorporate a **firewall**. |
+| **Use secure gateways** to allow internal users to connect to external networks. | Use **external authentication databases**, such as **RADIUS**. |
+| **Prohibit dial-up modems** on computers connected to the internal network (prevents bypassing perimeter controls). | Any user access originating outside the protected network must be **identified and authenticated at the gateway**. |
+| **Monitor e-mail messages** flowing through information systems for internal policy compliance. | Employ **content filtering** to permit or deny services to specific external hosts. |
+| — | **Accredit external connections** prior to use. |
 
 ---
 
@@ -34,11 +56,11 @@ Below are **five major cloud attacks**—combining the four core Lecture 8 attac
 
 ```mermaid
 flowchart LR
-    A1["1. Host Hopping (Cross-Tenant via Weak Isolation)"] --> Target["Compromised Tenant Data & Cloud Infrastructure"]
-    A2["2. Malicious Insider (Privilege Abuse)"] --> Target
-    A3["3. Identity Theft (Rogue Clouds & Unlimited Accounts)"] --> Target
-    A4["4. Service Engine Attack (VM-to-Management Layer Escape)"] --> Target
-    A5["5. DDoS / EDoS (Resource & Billing Exhaustion)"] --> Target
+    A1["1. Host Hopping<br/>(Cross-Tenant via Weak Isolation)"] --> Target["Compromised Tenant Data &<br/>Cloud Infrastructure"]
+    A2["2. Malicious Insider<br/>(Privilege Abuse)"] --> Target
+    A3["3. Identity Theft<br/>(Rogue Clouds & Unlimited Accounts)"] --> Target
+    A4["4. Service Engine Attack<br/>(VM-to-Management Layer Escape)"] --> Target
+    A5["5. DDoS / EDoS<br/>(Resource & Billing Exhaustion)"] --> Target
 ```
 
 ---
@@ -141,7 +163,7 @@ Organizations secure their workloads using native tools from **Public Cloud Vend
 ---
 
 ## Self-Test Revision Checklist
-- [ ] Can I contrast **Internal vs. External Attackers** in terms of origin, initial access, and detection difficulty?
+- [ ] Can I contrast **Internal vs. External Attackers** and recall the **Internal vs. External Security Requirements** (hide internal DNS, secure gateways, RADIUS, firewall, content filtering)?
 - [ ] Can I explain all **5 Cloud Attacks** (Host Hopping, Malicious Insider, Identity Theft, Service Engine, DDoS/EDoS) with **Definition, Mechanism, Real-World Example, and Preventive Measures**? *(Assg 2 Q6)*
 - [ ] Can I name at least 3 security services each for **AWS**, **Microsoft Azure**, and **Google Cloud**?
 - [ ] Can I list 4+ **Private Cloud** security vendors (VMware NSX, Fortinet FortiGate VM, Palo Alto VM-Series, Check Point CloudGuard, Trend Micro, Cisco) and their main roles?

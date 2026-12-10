@@ -7,6 +7,15 @@ assignment_refs: ["Q7", "Q8"]
 status: pending
 tags: [cloud-computing, mca-sem3, module-2, business]
 ---
+---
+subject: Cloud Computing
+module: Module 2
+weightage: "30-33 Marks"
+priority: High
+assignment_refs: ["Q7", "Q8"]
+status: pending
+tags: [cloud-computing, mca-sem3, module-2, business]
+---
 
 # Multi-Cloud Management Systems
 
@@ -30,43 +39,45 @@ tags: [cloud-computing, mca-sem3, module-2, business]
 
 ---
 
-## 2. Multi-Cloud Management Ecosystem
+## 2. Multi-Cloud Management Market Ecosystem (Lecture 9 — DoubleHorn)
 
-A Multi-Cloud Management Platform (MCMP)—such as **DoubleHorn** (referenced in Lecture 9) or **RightScale**—sits as a unified orchestration and brokerage layer between diverse **Cloud Service Providers (CSPs)** and **End Users / Enterprise Teams**.
+A Multi-Cloud Management Platform (MCMP)—such as **DoubleHorn** (referenced in Lecture 9) or **RightScale**—sits as a unified orchestration and brokerage layer connecting **Cloud Service Providers (CSPs)** with **End Users** through six integrated capabilities: **Dashboard, Services, Reporting, Design, Marketplace, and Billing**.
 
 ```mermaid
-flowchart LR
-    subgraph Users["End Users & Enterprise Teams"]
-        U1["Developers & DevOps"]
-        U2["IT Admins / Service Brokers"]
-        U3["Business Units / Finance"]
+flowchart TB
+    subgraph CSPs["Cloud Service Providers (CSPs)"]
+        direction LR
+        C1["Vendor 1<br/>(e.g., AWS)"]
+        C2["Vendor 2<br/>(e.g., Azure)"]
+        C3["Vendor 3<br/>(e.g., GCP / Private)"]
     end
 
     subgraph MCMP["Multi-Cloud Management Platform (e.g., DoubleHorn / RightScale)"]
-        P1["Self-Service Provisioning Portal"]
-        P2["Cost & Activity Monitoring"]
-        P3["Automation & Task Scheduler"]
-        P4["Governance, Security & Backup"]
+        direction TB
+        subgraph Row1[" "]
+            direction LR
+            M1["Dashboard"]
+            M2["Services"]
+            M3["Reporting"]
+        end
+        subgraph Row2[" "]
+            direction LR
+            M4["Design"]
+            M5["Marketplace"]
+            M6["Billing"]
+        end
+        Row1 ~~~ Row2
     end
 
-    subgraph CSPs["Heterogeneous Cloud Service Providers"]
-        C1["Public Clouds (AWS, Azure, GCP)"]
-        C2["Private Clouds (OpenStack, VMware)"]
-        C3["SaaS / Hybrid Endpoints"]
+    subgraph Users["End Users"]
+        direction LR
+        U1["Employees"]
+        U2["Partners"]
+        U3["Customers"]
     end
 
-    U1 <--> P1
-    U2 <--> P2
-    U2 <--> P3
-    U3 <--> P4
-
-    P1 <--> C1
-    P1 <--> C2
-    P2 <--> C1
-    P2 <--> C3
-    P3 <--> C2
-    P4 <--> C1
-    P4 <--> C3
+    CSPs --> MCMP
+    Users --> MCMP
 ```
 
 ---
@@ -147,7 +158,7 @@ RightScale uses a **SaaS-based Control Plane** coupled with lightweight **Cloud 
 ## 8. Self-Test Revision Checklist
 
 - [ ] Can I define Multi-Cloud Management and explain how it enables **IT-as-a-Service (ITaaS)**?
-- [ ] Can I draw the **Multi-Cloud Management Ecosystem** diagram (Users <-> MCMP like DoubleHorn/RightScale <-> CSPs)?
+- [ ] Can I draw the **Multi-Cloud Management Ecosystem** diagram (CSPs → 6 MCMP modules: Dashboard, Services, Reporting, Design, Marketplace, Billing ← Employees, Partners, Customers)?
 - [ ] Can I list the **4 Key Features** (Self-Service Provisioning, Activity & Cost Info, Advanced Backup, Schedule Tasks) and **3 Major Benefits**?
 - [ ] Can I explain the **Challenges of Heterogeneous Clouds** (Security, Network Redesign, Expertise/Overhead, API heterogeneity) for an 8–10 mark question?
 - [ ] Can I describe the **RightScale** architecture (`ServerTemplates`, Cloud Abstraction Layer) and its 4 core capabilities?
