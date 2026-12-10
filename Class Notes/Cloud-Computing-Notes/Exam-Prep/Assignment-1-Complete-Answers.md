@@ -7,6 +7,15 @@ assignment_refs: ["Assg 1 Q1-Q14"]
 status: pending
 tags: [cloud-computing, mca-sem3, exam-prep, assignment-1]
 ---
+---
+subject: Cloud Computing
+module: Exam-Prep
+weightage: "12-15 Marks"
+priority: Medium
+assignment_refs: ["Assg 1 Q1-Q14"]
+status: pending
+tags: [cloud-computing, mca-sem3, exam-prep, assignment-1]
+---
 
 # Assignment 1 — Complete Exam-Ready Answer Key (Module 1: Q1–Q14)
 
@@ -36,10 +45,10 @@ Modern Cloud Infrastructure did not emerge overnight; it evolved through the con
 
 ```mermaid
 flowchart LR
-    MF["Mainframe Computing\n(Time-Sharing & Centralization)"] --> CC["Cloud Infrastructure\n(Elastic, Metered, Virtualized)"]
-    CL["Cluster Computing\n(Commodity Scale-Out)"] --> CC
-    GR["Grid Computing\n(Distributed Pooling)"] --> CC
-    UT["Utility Computing\n(Pay-Per-Use Metering)"] --> CC
+    MF["Mainframe Computing<br/>(Time-Sharing & Centralization)"] --> CC["Cloud Infrastructure<br/>(Elastic, Metered, Virtualized)"]
+    CL["Cluster Computing<br/>(Commodity Scale-Out)"] --> CC
+    GR["Grid Computing<br/>(Distributed Pooling)"] --> CC
+    UT["Utility Computing<br/>(Pay-Per-Use Metering)"] --> CC
 ```
 
 ### The Key Paradigm Shift That Enabled Elasticity
