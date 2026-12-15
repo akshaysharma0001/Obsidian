@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Class Notes/Cloud-Computing-Notes/00-MOC-Cloud-Computing.md",
+                "file": "Class Notes/Full_Stack_Development_Revision_Notes_Complete.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00-MOC-Cloud-Computing"
+              "title": "Full_Stack_Development_Revision_Notes_Complete"
             }
           }
         ]
@@ -83,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 384.9375
+    "width": 244.57421875
   },
   "right": {
     "id": "a3920ba2fd51212b",
@@ -220,6 +220,7 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
+    "Class Notes/Cloud-Computing-Notes/00-MOC-Cloud-Computing.md",
     "Class Notes/Cloud-Computing-Notes/Exam-Prep/Assignment-2-Complete-Answers.md",
     "Class Notes/Cloud-Computing-Notes/Exam-Prep/Assignment-1-Complete-Answers.md",
     "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/04-Virtualization-and-Hypervisors.md",
@@ -229,7 +230,6 @@
     "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security/02-Security-Reference-Model-and-Boundaries.md",
     "Class Notes/Cloud-Computing-Notes/Exam-Prep/Last-Minute-Cheat-Sheet.md",
     "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/01-Evolution-Traditional-vs-Cloud.md",
-    "Class Notes/Cloud-Computing-Notes/00-MOC-Cloud-Computing.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security/01-Traditional-vs-Cloud-Security.md",
     "Class Notes/Full stack/01. Introduction to Full Stack Development.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security/03-Cloud-Threats-and-Abuse.md",
