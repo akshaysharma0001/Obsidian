@@ -13,15 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
-                "mode": "preview",
+                "file": "DSAVL.md",
+                "mode": "source",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01. HTML"
+              "title": "DSAVL"
             }
           }
         ]
@@ -223,8 +223,12 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
-    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
+    "Devops VL.md",
+    "DSAVL.md",
+    "02. DevOps Syllabus.md",
+    "01. Web Dev Syllabus.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
     "Webdev/Week 02 - Async JS & Promises/04. JS Architecture.md",
     "Class Notes/Full_Stack_Development_Revision_Notes_Complete.md",
     "Class Notes/Cloud-Computing-Notes/00-MOC-Cloud-Computing.md",
@@ -245,15 +249,11 @@
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/07-Cloud-Enablers-BI-and-BigData.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/06-Biz-Clouds-Industry-Domains.md",
     "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/05-VM-Migration-PrivateCloud-LoadBalancer.md",
-    "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/03-Adoption-Challenges-and-SLA-Math.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers",
     "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI",
     "Class Notes/Cloud-Computing-Notes/Exam-Prep",
     "Class Notes/Cloud-Computing-Notes",
-    "Cloud-Computing-Notes/Module-2-Business-and-Enablers/09-Future-Trends-in-Cloud.md",
-    "Cloud-Computing-Notes/Module-2-Business-and-Enablers/06-Biz-Clouds-Industry-Domains.md",
-    "Cloud-Computing-Notes/Module-2-Business-and-Enablers/08-Cloud-SCM-and-CRM.md",
     "Cloud-Computing-Notes/Module-2-Cloud-Security",
     "Cloud-Computing-Notes/Module-2-Business-and-Enablers",
     "Cloud-Computing-Notes/Module-1-High-ROI",
