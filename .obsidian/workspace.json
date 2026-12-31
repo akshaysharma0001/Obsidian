@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01. Web Dev Syllabus.md",
+                "file": "ToDo List.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "01. Web Dev Syllabus"
+              "title": "ToDo List"
             }
           }
         ]
@@ -223,12 +223,14 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
+    "18_lpa_36_week_roadmap_tracker.md",
+    "ToDo List.md",
+    "01. Web Dev Syllabus.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
     "Class Notes/Full_Stack_Development_Revision_Notes_Complete.md",
     "DSAVL.md",
     "Devops VL.md",
     "02. DevOps Syllabus.md",
-    "01. Web Dev Syllabus.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
     "Webdev/Week 02 - Async JS & Promises/04. JS Architecture.md",
     "Class Notes/Cloud-Computing-Notes/00-MOC-Cloud-Computing.md",
@@ -247,8 +249,6 @@
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/09-Future-Trends-in-Cloud.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/08-Cloud-SCM-and-CRM.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/07-Cloud-Enablers-BI-and-BigData.md",
-    "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers/06-Biz-Clouds-Industry-Domains.md",
-    "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI/05-VM-Migration-PrivateCloud-LoadBalancer.md",
     "Class Notes/Cloud-Computing-Notes/Module-2-Cloud-Security",
     "Class Notes/Cloud-Computing-Notes/Module-2-Business-and-Enablers",
     "Class Notes/Cloud-Computing-Notes/Module-1-High-ROI",
