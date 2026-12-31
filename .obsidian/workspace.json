@@ -23,6 +23,23 @@
               "icon": "lucide-file",
               "title": "ToDo List"
             }
+          },
+          {
+            "id": "76f6f42b4da4375d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "00. Week 01 - Index"
+            }
           }
         ]
       }
@@ -86,8 +103,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 244.57421875,
-    "collapsed": true
+    "width": 244.57421875
   },
   "right": {
     "id": "a3920ba2fd51212b",
@@ -224,10 +240,10 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
-    "18_lpa_36_week_roadmap_tracker.md",
-    "ToDo List.md",
-    "01. Web Dev Syllabus.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
+    "ToDo List.md",
+    "18_lpa_36_week_roadmap_tracker.md",
+    "01. Web Dev Syllabus.md",
     "Class Notes/Full_Stack_Development_Revision_Notes_Complete.md",
     "DSAVL.md",
     "Devops VL.md",
