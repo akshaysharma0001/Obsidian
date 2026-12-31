@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "DSAVL.md",
+                "file": "01. Web Dev Syllabus.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "DSAVL"
+              "title": "01. Web Dev Syllabus"
             }
           }
         ]
@@ -223,14 +223,14 @@
   },
   "active": "7b19f6ead121a0ec",
   "lastOpenFiles": [
-    "Devops VL.md",
+    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
+    "Class Notes/Full_Stack_Development_Revision_Notes_Complete.md",
     "DSAVL.md",
+    "Devops VL.md",
     "02. DevOps Syllabus.md",
     "01. Web Dev Syllabus.md",
     "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
-    "Webdev/Week 01 - HTML, CSS & JS Basics/00. Week 01 - Index.md",
     "Webdev/Week 02 - Async JS & Promises/04. JS Architecture.md",
-    "Class Notes/Full_Stack_Development_Revision_Notes_Complete.md",
     "Class Notes/Cloud-Computing-Notes/00-MOC-Cloud-Computing.md",
     "Class Notes/Cloud-Computing-Notes/Exam-Prep/Assignment-2-Complete-Answers.md",
     "Class Notes/Cloud-Computing-Notes/Exam-Prep/Assignment-1-Complete-Answers.md",
