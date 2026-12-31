@@ -15,7 +15,10 @@
               "state": {
                 "file": "Webdev/Week 01 - HTML, CSS & JS Basics/01. HTML.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "01. HTML"
